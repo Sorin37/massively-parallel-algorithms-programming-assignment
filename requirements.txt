@@ -2,3 +2,5 @@ jupyterlab
 matplotlib
 pyspark
 tqdm
+pandas
+seaborn
